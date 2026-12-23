@@ -10,3 +10,5 @@ unworn outfits, airport-floor grit in the wheels) so the counted details
 (Seven days / 14 souvenirs / two outfits) feel like evidence, then lands
 on the flat two-beat closer: "The trip ended. My sentence didn't."
 154/160 characters — near the cap without padding.
+
+Validated locally before submission.
